@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-912D4ZR2HV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-912D4ZR2HV');
+</script>
+
+<!-- Robust Anti-Reload (Blocking Live Server) -->
+<script>
+(function() {
+    const block = (m) => console.log("Blocking reload attempt: " + m);
+    try {
+        // Simple override
+        window.location.reload = function() { block("location.reload"); };
+        window.history.go = function() { block("history.go"); };
+        window.location.replace = function() { block("location.replace"); };
+        
+        // Prevent meta refresh
+        const preventRefresh = () => {
+            const refresh = document.querySelector('meta[http-equiv="refresh"]');
+            if (refresh) {
+                console.log("Blocking meta refresh");
+                refresh.remove();
+            }
+        };
+        setInterval(preventRefresh, 1000);
+
+        // Block beforeunload popup if it exists
+        window.addEventListener('beforeunload', (event) => {
+            event.stopImmediatePropagation();
+        }, true);
+
+    } catch(e) { console.error("Reload fix error:", e); }
+})();
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geodash - Play Online for Free</title>
+    <meta name="description" content="Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!"> 
+    <meta name="author" content="HSINI">
+<script src="/js/main.js"></script>
+<style media="screen">
+html, body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  font-size: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  overflow: hidden;
+}
+#wrapper {
+  display: block;
+  width: 100vw;
+  height: 75vw;
+  position: relative;
+}
+#monitors {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+@media (min-aspect-ratio: 480/360) {
+  #wrapper {
+    height: 100vh;
+    width: 133.33333333333334vh;
+  }
+}
+#stage {
+  width: 100%;
+  height: 100%;
+}
+
+#loading-progress {
+  color: #0ff;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  font-size: 16px;
+}
+
+
+.monitor {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  overflow: hidden;
+  padding: 3px;
+  color: white;
+  white-space: pre;
+}
+.monitor-label {
+  margin: 0 5px;
+  font-weight: bold;
+}
+.monitor-value {
+  display: inline-block;
+  vertical-align: top;
+  min-width: 34px;
+  text-align: center;
+  border-radius: 0.25rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  user-select: text;
+  transform: translateZ(0);
+}
+.default .monitor-value, .slider .monitor-value {
+  background-color: rgba(0, 0, 0, 0.5);
+  margin: 0 5px;
+  padding: 1px 3px;
+}
+.large {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 0.1rem 0.25rem;
+  min-width: 3rem;
+}
+.large .monitor-label {
+  display: none;
+}
+.large .monitor-value {
+  font-size: 1rem;
+  width: 100%;
+}
+.list {
+  padding: 0;
+  overflow: auto;
+  overflow-x: hidden;
+}
+.list .monitor-label {
+  text-align: center;
+  padding: 3px;
+  width: 100%;
+  display: block;
+  margin: 0;
+  box-sizing: border-box;
+  white-space: pre-wrap;
+}
+.list .monitor-value {
+  display: block;
+}
+.row {
+  margin: 2px 5px;
+  transform: translateZ(0);
+  text-align: left;
+  border-radius: 0.25rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  height: 20px;
+  line-height: 20px;
+  padding: 0 5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.slider input {
+  display: block;
+  width: 100%;
+  transform: translateZ(0);
+}
+#asking-box {
+  display: none;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background-color: rgba(33, 33, 33, 0.7);
+}
+.asking #asking-box {
+  display: block;
+}
+#question {
+  display: block;
+  margin: 0 10px;
+  margin-top: 10px;
+  font-size: 12px;
+  color: white;
+}
+#answer {
+  border: none;
+  background: none;
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  color: white;
+  padding: 10px;
+  box-sizing: border-box;
+}
+#answer:focus {
+  outline: none;
+}
+</style>
+
+    <meta property="og:title" content="Geodash - Play Online for Free">
+    <meta property="og:description" content="Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/geodash/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Geodash",
+  "description": "Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!",
+  "url": "https://unlockedgames.io/geodash/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Geodash - Play Online for Free">
+    <meta property="og:description" content="Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/geodash/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Geodash",
+  "description": "Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!",
+  "url": "https://unlockedgames.io/geodash/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Geodash - Play Online for Free">
+    <meta property="og:description" content="Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/geodash/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Geodash",
+  "description": "Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!",
+  "url": "https://unlockedgames.io/geodash/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Geodash - Play Online for Free">
+    <meta property="og:description" content="Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/geodash/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Geodash",
+  "description": "Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!",
+  "url": "https://unlockedgames.io/geodash/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  }
+}</script>
+
+    <meta property="og:title" content="Geodash - Play Online for Free">
+    <meta property="og:description" content="Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/geodash/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Geodash",
+  "description": "Play Geodash online for free. Unblocked and available on all devices. Experience the best Geodash gameplay now!",
+  "url": "https://unlockedgames.io/geodash/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsinidev"
+  }
+}</script>
+</head>
+<body>
+<div id="wrapper">
+<canvas id="stage"></canvas>
+<div id="monitors"></div>
+<div id="asking-box">
+<label id="question" for="answer">Question</label>
+<input type="text" id="answer">
+</div>
+</div>
+
+
+<span id="loading-progress">...</span>
+
+
+<script type="text/javascript" src="./gdash.js"></script>
+
+<!-- SEO CONTENT (Hidden) -->
+<div class="seo-generated-content" style="display:none; visibility:hidden;">
+<h2>What is Geodash?</h2>
+
+Geodash is a browser-based game that challenges players to create intricate structures using simple shapes. The game was created by Andrew Davie, an English artist, and designer who wanted to combine his passion for art with coding.
+
+<h2>How to Play</h2>
+
+To play Geodash, follow these steps:
+
+<p>The game consists of a grid where you can move shapes around to create structures.</p>
+<p>You start with a set of basic shapes: squares, triangles, circles, and rectangles.</p>
+<p>To add more complexity to your structure, you can use the shape builder tool.</p>
+<p>You can also draw lines between shapes to connect them.</p>
+
+<h2>Controls</h2>
+
+The controls for Geodash are as follows:
+
+<p>The grid is controlled using the arrow keys (↑, ↓, ←, →) to move shapes around.</p>
+<p>The shape builder tool is used to create new shapes and add them to the grid.</p>
+<p>You can also use the mouse to drag shapes around or select multiple shapes at once.</p>
+
+<h2>Tips and Tricks for Success</h2>
+
+Here are some tips to help you improve your gameplay:
+
+<p>Start with simple structures and gradually move on to more complex ones.</p>
+<p>Use the shape builder tool to create symmetrical structures, which can be visually appealing.</p>
+<p>Experiment with different shapes and their combinations to find what works best for you.</p>
+<p>Don't be afraid to try new things – it's okay to make mistakes and learn from them.</p>
+
+<h2>Why You Should Play It</h2>
+
+Geodash is an excellent game for:
+
+<p>Developing spatial reasoning and problem-solving skills.</p>
+<p>Improving your multitasking abilities, as you need to move multiple shapes around simultaneously.</p>
+<p>Enhancing your creativity and ability to think outside the box.</p>
+<p>Relaxation and stress relief – Geodash is a calming and meditative game!</p>
+
+<h2>Conclusion</h2>
+
+Geodash is a unique and engaging browser-based game that offers hours of entertainment and challenge. With its simple controls and intuitive interface, it's easy to learn and master. Whether you're looking for a way to improve your spatial reasoning or simply want to relax, Geodash is an excellent choice. Give it a try today!
+</div>
+<script>
+    // Silently block specific Live Server reload triggers if possible
+    
+</script>
+</body>
+</html>
